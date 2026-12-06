@@ -1,0 +1,22 @@
+{
+  "name": "nandisha-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "test": "node --test scripts/smoke.test.mjs",
+    "enhance": "node scripts/enhance.mjs",
+    "assets": "node scripts/fetch-brand-assets.mjs",
+    "preview": "node scripts/export-preview.mjs"
+  },
+  "optionalDependencies": {
+    "motion": "^12.0.0",
+    "@iconscout/unicons": "^4.0.0",
+    "esbuild": "^0.25.0"
+  }
+}

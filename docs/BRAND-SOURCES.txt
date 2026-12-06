@@ -1,0 +1,13 @@
+SKY BLOOM 2.0 — BRAND REFERENCES
+All brand marks are for identification only. Review permissions and current guidelines before public deployment.
+Exact image URLs: src/brand-assets.json.
+UTA: Seeklogo reproduction of UTA initials mark. Official brand guidance: https://www.uta.edu/administration/mme/brand-standards
+Dallas College: image from Dallas College's own 2020 branding announcement. https://www.dallascollege.edu/news/2020/group-behind-dallas-colleges-new-branding-shares-insights-on-how-we-got-here/
+NAU: Common App institutional logo; brand usage guidance https://in.nau.edu/brand-strategic-communications/brand-resources/official-logos/
+PMI: Todd French Lab image; institute site https://in.nau.edu/pmi/. Confirm current authorized mark.
+GoldenGate: Virtual Edu Fair Nepal affiliated college mark; verify correct secondary-school version before publication. School site https://sec.goldengateintl.com/
+Sodexo: SEYSO customer logo; trademark guidance https://www.sodexo.com/legal/legal-privacy
+NAU High Country Conference Center: parent university mark, not separate venue logo. https://library.nau.edu/speccoll/exhibits/louies_legacy/hcccenter.html
+Globe Saving and Credit Cooperative: exact logo unverified; text only. No substitution.
+Middle school / Green House: institution unconfirmed; text only.
+Technology marks: Devicon v2.16.0 references, Icons8 Excel image reference, and bundled Font Awesome Free brand SVGs (CC BY 4.0 for icons). Logos belong to their owners. Generic skills remain text-only.

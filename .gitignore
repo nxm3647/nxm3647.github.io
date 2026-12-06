@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.tmp
+public/assets/motion.bundle.js
+public/assets/unicons/

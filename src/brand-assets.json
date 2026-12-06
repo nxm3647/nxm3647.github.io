@@ -1,0 +1,109 @@
+{
+  "Python": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg",
+    "file": "python.svg",
+    "fallback": "fa-python.svg"
+  },
+  "Java": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg",
+    "file": "java.svg",
+    "fallback": "fa-java.svg"
+  },
+  "C": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg",
+    "file": "c.svg"
+  },
+  "JavaScript": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg",
+    "file": "javascript.svg",
+    "fallback": "fa-js.svg"
+  },
+  "HTML": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg",
+    "file": "html5.svg",
+    "fallback": "fa-html5.svg"
+  },
+  "CSS": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg",
+    "file": "css3.svg",
+    "fallback": "fa-css3-alt.svg"
+  },
+  "React": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg",
+    "file": "react.svg",
+    "fallback": "fa-react.svg"
+  },
+  "TypeScript": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg",
+    "file": "typescript.svg"
+  },
+  "Node.js": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg",
+    "file": "nodejs.svg",
+    "fallback": "fa-node-js.svg"
+  },
+  "MySQL": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg",
+    "file": "mysql.svg"
+  },
+  "PostgreSQL": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg",
+    "file": "postgresql.svg"
+  },
+  "Supabase": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg",
+    "file": "supabase.svg"
+  },
+  "Git": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg",
+    "file": "git.svg",
+    "fallback": "fa-git-alt.svg"
+  },
+  "GitHub": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg",
+    "file": "github.svg",
+    "fallback": "fa-github.svg"
+  },
+  "Linux (Ubuntu)": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ubuntu/ubuntu-original.svg",
+    "file": "ubuntu.svg",
+    "fallback": "fa-ubuntu.svg"
+  },
+  "Azure": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg",
+    "file": "azure.svg"
+  },
+  "Jira": {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jira/jira-original.svg",
+    "file": "jira.svg",
+    "fallback": "fa-jira.svg"
+  },
+  "Microsoft Excel": {
+    "url": "https://img.icons8.com/color/48/microsoft-excel-2019.png",
+    "file": "excel.png"
+  },
+  "uta": {
+    "url": "https://images.seeklogo.com/logo-png/45/1/uta-the-university-of-texas-at-arlington-logo-png_seeklogo-454092.png",
+    "file": "uta.png"
+  },
+  "dallas": {
+    "url": "https://pxl-dallascollegeedu.terminalfour.net/prod01/dc1-cdn-pxl/media/dallas-college/content-assets/images/news/-publishingimages/2020/Dallas-College-464X464.jpg",
+    "file": "dallas.jpg"
+  },
+  "nau": {
+    "url": "https://www.commonapp.org/static/38b824fb2451ac3e823075d18b84f98e/northern-arizona-university_1059.png",
+    "file": "nau.png"
+  },
+  "golden": {
+    "url": "https://www.plus2.virtualedufairnepal.com/uploads/plus2uploads/clients/goldengatecollege/logo/golden_gate_int_01jpg_20230530025026.jpg",
+    "file": "golden.jpg"
+  },
+  "pmi": {
+    "url": "https://toddfrenchlab.com/wp-content/uploads/2021/01/570x600-285x300-Slide-assets-PMI-Logo.png",
+    "file": "pmi.png"
+  },
+  "sodexo": {
+    "url": "https://seyso.org/assets/uploads/clients/1730734813.jpeg",
+    "file": "sodexo.jpg"
+  }
+}

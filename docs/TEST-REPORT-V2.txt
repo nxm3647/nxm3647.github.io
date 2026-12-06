@@ -1,0 +1,5 @@
+V2 verification: npm test: 3 passed / 0 failed.
+Chromium static rendering (external requests deliberately aborted):
+1440 light/dark, 390 light/dark, 768 light, 320 light: no horizontal overflow.
+Each page contained 4 projects, 5 skill groups, 3 leadership records; 25 rendered instances of local fallback logos.
+Direct localhost browser navigation blocked; generated HTML rendered via browser set_content. Node HTTP tests passed separately. Actual external logo requests, full service worker install and user-machine setup not verified.

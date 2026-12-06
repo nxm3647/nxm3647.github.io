@@ -1,0 +1,264 @@
+{
+  "profile": {
+    "name": "Nandisha Maharjan",
+    "role": "Computer science · Software & data",
+    "headline": "Computer Science Undergraduate",
+    "intro": "I study computer science at the University of Texas at Arlington, with a background in economics, finance and accounting. I enjoy building software, organizing data and understanding the business needs behind a system.",
+    "location": "Hurst, Texas",
+    "email": "maharjannandisha@gmail.com",
+    "github": "https://github.com/nxm3647",
+    "linkedin": "https://linkedin.com/in/nandisha-maharjan",
+    "focus": "Software engineering · Data systems · Technology in financial services",
+    "about": "My path to computer science started with management, accounting and economics in Nepal. Since moving to the United States for higher education, I have developed a foundation in programming, database design and operating systems while continuing to draw on that business background. Working in research administration, financial services and customer-facing roles taught me to pay attention to records, people and the details that keep an operation running.",
+    "objective": "I am interested in software development, data-oriented work and technology or analyst roles in financial services.",
+    "replit": ""
+  },
+  "projects": [
+    {
+      "id": "teachtrack",
+      "title": "TeachTrack",
+      "category": "Full-stack · University survey platform",
+      "status": "In progress",
+      "period": "UTA team project",
+      "icon": "clipboard",
+      "summary": "A full-stack survey platform for the University of Texas at Arlington, built with a five-member team using Agile and Scrum.",
+      "role": "Database schema, migrations and seed data",
+      "details": [
+        "Managed the PostgreSQL schema, migrations and seed data on Supabase.",
+        "Collaborated with four other team members through GitHub and Jira for sprint planning.",
+        "Worked within an Agile/Scrum development process for a university survey platform."
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "GitHub",
+        "Jira"
+      ],
+      "url": ""
+    },
+    {
+      "id": "physicians-db",
+      "title": "Physicians Database System",
+      "category": "Relational databases · Healthcare data",
+      "status": "2024 project",
+      "period": "2024",
+      "icon": "database",
+      "summary": "A relational MySQL database for managing physician and clinic information, with normalized tables and SQL reporting queries.",
+      "role": "Database design and implementation",
+      "details": [
+        "Designed normalized tables for physicians, specialties, departments and contact information.",
+        "Implemented SQL queries for inserting, updating, retrieving and reporting data.",
+        "Applied primary and foreign key constraints to maintain consistency and referential integrity."
+      ],
+      "stack": [
+        "MySQL",
+        "SQL",
+        "Relational modeling",
+        "Data integrity"
+      ],
+      "url": ""
+    },
+    {
+      "id": "checkers",
+      "title": "Checkers Game",
+      "category": "Web application · Team project",
+      "status": "2024 project",
+      "period": "UTA · 2024",
+      "icon": "gamepad",
+      "summary": "A web-based checkers application combining a Java-based technology stack, browser technologies and a relational SQL database for user authentication and player statistics.",
+      "role": "Web development and database design",
+      "details": [
+        "Developed the web application using Java, SQL, HTML, CSS and JavaScript.",
+        "Designed a relational SQL database intended to support secure user authentication and player statistics.",
+        "Collaborated with a team using Agile development practices."
+      ],
+      "stack": [
+        "Java",
+        "SQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Agile"
+      ],
+      "url": ""
+    },
+    {
+      "id": "todo",
+      "title": "To-do Web Application",
+      "category": "Frontend · Task management",
+      "status": "In progress",
+      "period": "Personal project",
+      "icon": "tasks",
+      "summary": "A browser-based task management application built with core web technologies.",
+      "role": "Web application development",
+      "details": [
+        "Built a task management web application using HTML, CSS and JavaScript."
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "url": ""
+    }
+  ],
+  "skills": [
+    {
+      "title": "Programming",
+      "icon": "code",
+      "items": [
+        "Python",
+        "Java",
+        "C",
+        "SQL",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Web & full stack",
+      "icon": "laptop",
+      "items": [
+        "HTML",
+        "CSS",
+        "React",
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "title": "Data & databases",
+      "icon": "database",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "Supabase",
+        "Relational database design",
+        "SQL reporting"
+      ]
+    },
+    {
+      "title": "Tools & collaboration",
+      "icon": "wrench",
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux (Ubuntu)",
+        "Microsoft Excel",
+        "Azure",
+        "Jira",
+        "Agile / Scrum"
+      ]
+    },
+    {
+      "title": "Business foundations",
+      "icon": "briefcase",
+      "items": [
+        "Economics",
+        "Finance",
+        "Financial accounting",
+        "Record-keeping"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Office Assistant",
+      "organization": "Pathogen & Microbiome Institute",
+      "period": "Jul – Dec 2022",
+      "icon": "briefcase",
+      "description": "Managed financial records, invoices and inventory for research teams. Supported administrative operations and kept data organized.",
+      "tags": [
+        "Financial records",
+        "Inventory",
+        "Administration"
+      ]
+    },
+    {
+      "title": "Administrative Assistant",
+      "organization": "Globe Saving and Credit Cooperative",
+      "period": "2021",
+      "icon": "bank",
+      "description": "Assisted customers with documentation and front-desk operations while supporting daily record-keeping in a financial institution.",
+      "tags": [
+        "Financial services",
+        "Customer documentation",
+        "Records"
+      ]
+    },
+    {
+      "title": "Food Service Worker",
+      "organization": "Sodexo",
+      "period": "2022",
+      "icon": "users",
+      "description": "Handled customer service and daily operations in a high-volume environment.",
+      "tags": [
+        "Customer service",
+        "Operations"
+      ]
+    },
+    {
+      "title": "Server",
+      "organization": "NAU High Conference Center",
+      "period": "2022",
+      "icon": "users",
+      "description": "Provided food and beverage service at conferences and university events, coordinating with team members to support timely service and a positive guest experience.",
+      "tags": [
+        "Teamwork",
+        "Event service"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Texas at Arlington",
+      "degree": "B.S. in Computer Science",
+      "period": "Aug 2024 – Dec 2026",
+      "gpa": "3.55",
+      "note": "Expected completion: December 2026. Program curriculum includes data structures and algorithms, software engineering, operating systems, databases, programming languages, computer networks and artificial intelligence."
+    },
+    {
+      "school": "Dallas College – Richland Honors Academy",
+      "degree": "Associate of Science",
+      "period": "Jan 2023 – May 2024",
+      "gpa": "3.72",
+      "note": "Richland Honors Academy. The A.S. provides a transferable foundation in mathematics, natural sciences, communication and the Texas core curriculum."
+    },
+    {
+      "school": "Northern Arizona University",
+      "degree": "B.S. Computer Science studies",
+      "period": "Jan – Dec 2022",
+      "gpa": "3.76",
+      "note": "Previous undergraduate study. The computer science program covers programming, algorithms, software design and computing foundations."
+    },
+    {
+      "school": "Golden Gate International Secondary School, Nepal",
+      "degree": "Higher Secondary Education (+2) · Management",
+      "period": "Jan 2018 – Feb 2021",
+      "gpa": "3.52",
+      "note": "Accounting & Economics"
+    }
+  ],
+  "leadership": [
+    {
+      "title": "Basketball Team Captain",
+      "organization": "Golden Gate International Secondary School",
+      "icon": "trophy",
+      "description": "Led the team to multiple gold and silver medal finishes in inter-school competitions. Coordinated training, communicated with coaches, managed logistics and conducted practices when the coach was absent."
+    },
+    {
+      "title": "Green House Captain",
+      "organization": "Middle school · Green House",
+      "icon": "users",
+      "description": "Managed house-level academic and sports activities, leading Green House to top overall performance among four competing houses."
+    },
+    {
+      "title": "Founder, Online Clothing Business",
+      "organization": "Nepal",
+      "icon": "shopping-bag",
+      "description": "Launched and operated a small online clothing business, managing sourcing, pricing and sales. Closed the business when relocating to the United States for higher education."
+    }
+  ]
+}
